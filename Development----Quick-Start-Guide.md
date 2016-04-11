@@ -10,10 +10,6 @@ In order to start you will need:
 2. Project should be already configured what could be missing is (all in project structure)
   * Project SDK for plugin probably needs changing. Choose one you've configured during environment preparation
   * In libraries panel, add jars for all libraries which are missing
-  * Add following jars from IntelliJ Idea libs folder as libraries:
-    * forms_rt.jar
-    * idea.jar
-    * openapi.jar
 3. Create Run configuration of type Plugin
   * as JRE set IntelliJ Idea 
   * Use classpath of module _jenkins-control-plugin_
